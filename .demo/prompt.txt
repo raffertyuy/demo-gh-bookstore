@@ -1,0 +1,19 @@
+## Break work items into tasks
+
+@workspace break down this user story into developer tasks to work on for this project.
+
+Title: As a user, I should see the rating of each book in the bookstore list
+
+Description: A lot of the users have said that there's no clear way to distinguish the quality of the books in our portal. We should have a rating feature or something similar to that to allow users to quickly pick up most highest rated books from the other users.
+
+{copy paste images}
+{attach task-manager.prompt.md}
+
+
+## Generate Implementation Plan
+@workspace generate a code implementation plan for these changes
+
+
+## Copilot Edits / Agents
+1. Go to Copilot Edits and make sure Agent is selected
+2. Go to Copilot Chat and click "Edit with Copilot
